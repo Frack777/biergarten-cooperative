@@ -1,0 +1,7 @@
+node_modules/
+cache/
+artifacts/
+deployment.json
+.env
+.env.local
+.DS_Store
