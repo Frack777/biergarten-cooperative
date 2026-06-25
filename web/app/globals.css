@@ -1,0 +1,106 @@
+:root {
+  --bg: #0f1824;
+  --panel: #1a2838;
+  --blue: #0066b3;
+  --gold: #e8b84a;
+  --text: #f0ebe3;
+  --muted: #8fa3b8;
+  --ok: #5cb85c;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 3px solid var(--blue);
+}
+
+h1 { font-size: 1.35rem; }
+.top p { color: var(--muted); font-size: 0.85rem; }
+
+.steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.steps li {
+  background: var(--panel);
+  border: 1px solid #2a4060;
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.steps li.active { border-color: var(--gold); }
+.steps li.done { border-color: var(--ok); opacity: 0.85; }
+
+.steps strong { color: var(--gold); }
+.steps span { font-size: 0.9rem; color: var(--muted); }
+
+.proposal { font-style: italic; color: var(--text) !important; }
+
+button {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #2a4060;
+  background: #243448;
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+}
+
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+button.primary { background: var(--blue); border-color: var(--blue); }
+button.primary:not(:disabled):hover { filter: brightness(1.1); }
+
+.row { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+
+code {
+  font-size: 0.8rem;
+  background: #243448;
+  padding: 0.2em 0.5em;
+  border-radius: 4px;
+}
+
+.badge {
+  background: var(--blue);
+  padding: 0.25em 0.6em;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.msg { margin-top: 1rem; color: var(--ok); font-size: 0.9rem; }
+.warn { color: #e0a050; margin-top: 0.5rem; }
+
+footer {
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-align: center;
+}
